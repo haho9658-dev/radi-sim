@@ -1,0 +1,10 @@
+# 배포에서 제외. src/, config.py, requirements.txt 등은 포함됨
+.git*
+.vscode
+__pycache__
+*.pyc
+.venv
+venv
+.env
+*.md
+local.settings.json

@@ -1,0 +1,13 @@
+# 로컬 설정 (비밀 포함 가능)
+local.settings.json
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Azure Functions
+.python_packages/
